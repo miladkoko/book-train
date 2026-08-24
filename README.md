@@ -14,17 +14,13 @@ courses/
     lessons/
       01-linear-algebra-calculus/
         01-vectors-and-matrices.md
-```
-
-در آینده دوره‌های دیگر نیز به شکل پوشه مستقل اضافه می‌شوند، برای مثال:
-
-```text
-courses/
-  financial-mathematics/
-  economics/
-  programming/
+  finance-fpa/
+    README.md
+    syllabus.md
+    lessons/
 ```
 
 ## دوره‌های فعلی
 
 - [ریاضیات مالی](courses/financial-mathematics/README.md)
+- [Finance, FP&A & Business English](courses/finance-fpa/README.md)
